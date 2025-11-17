@@ -1,0 +1,149 @@
+:root{
+  --navy:#0059b3;
+  --bg:#f5f7fa;
+  --muted:#6b7280;
+  --white:#fff;
+}
+
+/* Reset + base */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; font-family:'Poppins',sans-serif;
+  background:var(--bg); color:#0b2540;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* container */
+.container{width:90%; max-width:1100px; margin:0 auto}
+
+/* header */
+.site-header{background:var(--white); border-bottom:1px solid #e6eefc}
+.header-inner{display:flex; align-items:center; justify-content:space-between; padding:18px 0}
+.brand h1{margin:0; color:var(--navy); font-size:1.15rem}
+.brand .tag{color:var(--muted); font-size:0.9rem}
+
+/* nav */
+.main-nav a{margin-left:18px; text-decoration:none; color:var(--navy); font-weight:500}
+.main-nav a.btn-cta{background:var(--navy); color:var(--white); padding:8px 12px; border-radius:8px}
+.main-nav a.active{border-bottom:3px solid rgba(0,89,179,0.12); padding-bottom:6px}
+
+/* hero */
+.hero{display:flex; gap:40px; align-items:center; padding:60px 0}
+.hero-left{flex:1}
+.hero-right{flex:1; text-align:right}
+.hero h2{font-size:2.1rem; color:var(--navy); margin:0 0 12px}
+.lead{color:var(--muted); margin-bottom:20px}
+.hero-img{width:100%; max-width:420px; border-radius:14px; box-shadow:0 10px 24px rgba(3,64,140,0.08)}
+
+/* buttons */
+.btn{background:var(--navy); color:var(--white); padding:10px 18px; border-radius:10px; text-decoration:none; display:inline-block; margin-right:10px}
+.btn-outline{background:transparent; border:1px solid rgba(0,89,179,0.12); padding:10px 18px; border-radius:10px; color:var(--navy)}
+
+/* services */
+.services{padding:40px 0}
+.section-title{text-align:center; color:var(--navy); margin-bottom:18px}
+.services-grid{display:flex; gap:20px; justify-content:center}
+.card{background:var(--white); padding:18px; border-radius:12px; width:260px; text-align:center; box-shadow:0 6px 18px rgba(10,37,84,0.04)}
+.card img{width:100%; height:150px; object-fit:cover; border-radius:10px; margin-bottom:12px}
+.card h4{margin:8px 0}
+
+/* content narrow */
+.content{padding:40px 0}
+.narrow{max-width:900px; margin:0 auto; text-align:center}
+
+/* about grid */
+.about-grid{display:flex; gap:24px; align-items:center; justify-content:center; margin-top:20px}
+.about-img{max-width:420px; width:100%; border-radius:12px}
+
+/* form */
+.form-section{display:flex; justify-content:center; padding:50px 0}
+.form-card{background:var(--white); padding:28px; border-radius:14px; max-width:480px; width:100%; box-shadow:0 8px 30px rgba(10,37,84,0.05)}
+.form-card h2{margin-top:0; margin-bottom:18px; color:var(--navy); text-align:center}
+.form-card input, .form-card select{width:100%; padding:12px; margin-bottom:12px; border-radius:8px; border:1px solid #e6eefc; font-size:0.95rem}
+.row{display:flex; gap:10px}
+.row input{flex:1}
+
+/* cards grid for appointments */
+.cards-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:18px}
+.app-card{background:var(--white); padding:16px; border-radius:12px; box-shadow:0 6px 18px rgba(10,37,84,0.04)}
+.app-card h4{margin:6px 0}
+.app-meta{color:var(--muted); margin:6px 0}
+
+.app-actions{display:flex; gap:8px; margin-top:12px}
+.app-actions button{padding:8px 12px; border-radius:8px; border:0; cursor:pointer}
+.btn-edit{background:rgba(0,89,179,0.08); color:var(--navy)}
+.btn-delete{background:#ffdada; color:#8a1a1a}
+
+/* modal */
+.modal{position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(7,18,39,0.55); z-index:60}
+.modal-inner{background:var(--white); padding:22px; border-radius:12px; width:100%; max-width:420px; box-shadow:0 16px 40px rgba(3,64,140,0.12)}
+.form-card.small{padding:16px}
+
+/* footer */
+.site-footer{background:var(--white); border-top:1px solid #e6eefc; padding:18px 0; margin-top:40px; text-align:center; color:var(--muted)}
+
+/* responsive */
+@media (max-width:900px){
+  .hero{flex-direction:column; text-align:center}
+  .hero-right{text-align:center}
+  .about-grid{flex-direction:column}
+  .header-inner{flex-direction:column; gap:10px}
+  .main-nav a{margin-left:8px}
+}
+
+/* Center the button and make it look modern blue */
+form {
+  text-align: center; /* Center items horizontally */
+}
+
+/* LOGIN PAGE STYLES */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.login-container h2 {
+  color: var(--navy);
+  margin-bottom: 18px;
+}
+
+.form-card button.btn-login {
+  background-color: var(--navy);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-card button.btn-login:hover {
+  background-color: #004080;
+}
+
+/* BACK TO HOME BUTTON */
+.back-home {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.back-btn {
+  display: inline-block;
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #003c7e;
+}

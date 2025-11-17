@@ -1,0 +1,61 @@
+/* 🌈 Cute & cheerful theme */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #f9fafb;
+    padding-top: 80px; /* space for fixed navbar */
+}
+
+/* --- Navbar --- */
+.navbar-brand {
+    font-size: 1.8rem;
+}
+
+/* Make navbar fixed at the top */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* --- Card & Button Styles --- */
+.card-title {
+    font-weight: 700;
+    color: #1e3a8a; /* matching Minty primary */
+}
+
+.card-text {
+    color: #555;
+}
+
+.btn-primary {
+    background-color: #3b82f6;
+    border: none;
+}
+
+.btn-success {
+    background-color: #4ade80;
+    border: none;
+}
+
+/* --- Footer (normal, not fixed) --- */
+footer {
+    position: static; /* no fixed or absolute */
+    width: 100%;
+    background-color: #20c997;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px; /* space before footer */
+}
+
+/* --- Headings --- */
+h1, h2, h3, h4, h5, h6 {
+    color: #1e3a8a;
+}
+
+/* --- Container spacing --- */
+.container {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
